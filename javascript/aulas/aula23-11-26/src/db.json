@@ -1,0 +1,341 @@
+{
+  "funcionarios": [
+    {
+      "id": "1",
+      "nome": "Mickey Mouse",
+      "cargo": "Analista Administrativo",
+      "dataNascimento": "1968-01-01",
+      "dataAdmissao": "2015-01-01",
+      "cpf": "10027182959",
+      "salario": 3200
+    },
+    {
+      "id": "2",
+      "nome": "Homem-Aranha",
+      "cargo": "Desenvolvedor Front-end",
+      "dataNascimento": "1969-02-02",
+      "dataAdmissao": "2016-03-02",
+      "cpf": "10054365848",
+      "salario": 3475
+    },
+    {
+      "id": "3",
+      "nome": "Harry Potter",
+      "cargo": "Desenvolvedor Back-end",
+      "dataNascimento": "1970-03-03",
+      "dataAdmissao": "2017-05-03",
+      "cpf": "10081548737",
+      "salario": 3750
+    },
+    {
+      "id": "4",
+      "nome": "Batman",
+      "cargo": "Designer UX/UI",
+      "dataNascimento": "1971-04-04",
+      "dataAdmissao": "2018-07-04",
+      "cpf": "10108731642",
+      "salario": 4025
+    },
+    {
+      "id": "5",
+      "nome": "Darth Vader",
+      "cargo": "Gerente de Projetos",
+      "dataNascimento": "1972-05-05",
+      "dataAdmissao": "2019-09-05",
+      "cpf": "10135914531",
+      "dataDemissao": "2026-08-05",
+      "salario": 4300
+    },
+    {
+      "id": "6",
+      "nome": "Elsa",
+      "cargo": "Assistente Financeiro",
+      "dataNascimento": "1973-06-06",
+      "dataAdmissao": "2020-11-06",
+      "cpf": "10163097402",
+      "salario": 4575
+    },
+    {
+      "id": "7",
+      "nome": "Shrek",
+      "cargo": "Analista de Recursos Humanos",
+      "dataNascimento": "1974-07-07",
+      "dataAdmissao": "2021-01-07",
+      "cpf": "10190280336",
+      "dataDemissao": "2025-10-07",
+      "salario": 4850
+    },
+    {
+      "id": "8",
+      "nome": "Fiona",
+      "cargo": "Analista de Dados",
+      "dataNascimento": "1975-08-08",
+      "dataAdmissao": "2022-03-08",
+      "cpf": "10217463207",
+      "salario": 5125
+    },
+    {
+      "id": "9",
+      "nome": "Leia Organa",
+      "cargo": "Analista de Qualidade",
+      "dataNascimento": "1976-09-09",
+      "dataAdmissao": "2023-05-09",
+      "cpf": "10244646104",
+      "salario": 5400
+    },
+    {
+      "id": "10",
+      "nome": "Naruto Uzumaki",
+      "cargo": "Especialista em Suporte",
+      "dataNascimento": "1977-10-10",
+      "dataAdmissao": "2024-07-10",
+      "cpf": "10271829095",
+      "dataDemissao": "2026-01-10",
+      "salario": 5675
+    },
+    {
+      "id": "11",
+      "nome": "Goku",
+      "cargo": "Coordenador de Marketing",
+      "dataNascimento": "1978-11-11",
+      "dataAdmissao": "2015-09-11",
+      "cpf": "10299011984",
+      "salario": 5950
+    },
+    {
+      "id": "12",
+      "nome": "Scooby-Doo",
+      "cargo": "Assistente Comercial",
+      "dataNascimento": "1979-12-12",
+      "dataAdmissao": "2016-11-12",
+      "cpf": "10326194819",
+      "salario": 6225
+    },
+    {
+      "id": "13",
+      "nome": "Sonic",
+      "cargo": "Analista Administrativo",
+      "dataNascimento": "1980-01-13",
+      "dataAdmissao": "2017-01-13",
+      "cpf": "10353377708",
+      "salario": 6500
+    },
+    {
+      "id": "14",
+      "nome": "Ash Ketchum",
+      "cargo": "Desenvolvedor Front-end",
+      "dataNascimento": "1981-02-14",
+      "dataAdmissao": "2018-03-14",
+      "cpf": "10380560631",
+      "dataDemissao": "2024-05-14",
+      "salario": 3200
+    },
+    {
+      "id": "15",
+      "nome": "Lilo Pelekai",
+      "cargo": "Desenvolvedor Back-end",
+      "dataNascimento": "1982-03-15",
+      "dataAdmissao": "2019-05-15",
+      "cpf": "10407743502",
+      "dataDemissao": "2026-06-15",
+      "salario": 3475
+    },
+    {
+      "id": "16",
+      "nome": "Buzz Lightyear",
+      "cargo": "Designer UX/UI",
+      "dataNascimento": "1983-04-16",
+      "dataAdmissao": "2020-07-16",
+      "cpf": "10434926400",
+      "salario": 3750
+    },
+    {
+      "id": "17",
+      "nome": "Woody",
+      "cargo": "Gerente de Projetos",
+      "dataNascimento": "1984-05-17",
+      "dataAdmissao": "2021-09-17",
+      "cpf": "10462109399",
+      "salario": 4025
+    },
+    {
+      "id": "18",
+      "nome": "Mulher-Maravilha",
+      "cargo": "Assistente Financeiro",
+      "dataNascimento": "1985-06-18",
+      "dataAdmissao": "2022-11-18",
+      "cpf": "10489292216",
+      "salario": 4300
+    },
+    {
+      "id": "19",
+      "nome": "Superman",
+      "cargo": "Analista de Recursos Humanos",
+      "dataNascimento": "1986-07-19",
+      "dataAdmissao": "2023-01-19",
+      "cpf": "10516475177",
+      "salario": 4575
+    },
+    {
+      "id": "20",
+      "nome": "Pantera Negra",
+      "cargo": "Analista de Dados",
+      "dataNascimento": "1987-08-20",
+      "dataAdmissao": "2024-03-20",
+      "cpf": "10543658066",
+      "dataDemissao": "2026-11-20",
+      "salario": 4850
+    },
+    {
+      "id": "21",
+      "nome": "Indiana Jones",
+      "cargo": "Analista de Qualidade",
+      "dataNascimento": "1988-09-21",
+      "dataAdmissao": "2015-05-21",
+      "cpf": "10570840937",
+      "dataDemissao": "2018-12-21",
+      "salario": 5125
+    },
+    {
+      "id": "22",
+      "nome": "Hermione Granger",
+      "cargo": "Especialista em Suporte",
+      "dataNascimento": "1989-10-22",
+      "dataAdmissao": "2016-07-22",
+      "cpf": "10598023844",
+      "salario": 5400
+    },
+    {
+      "id": "23",
+      "nome": "Luke Skywalker",
+      "cargo": "Coordenador de Marketing",
+      "dataNascimento": "1990-11-23",
+      "dataAdmissao": "2017-09-23",
+      "cpf": "10625206703",
+      "salario": 5675
+    },
+    {
+      "id": "24",
+      "nome": "Tony Stark",
+      "cargo": "Assistente Comercial",
+      "dataNascimento": "1991-12-24",
+      "dataAdmissao": "2018-11-24",
+      "cpf": "10652389678",
+      "salario": 5950
+    },
+    {
+      "id": "25",
+      "nome": "Capitao America",
+      "cargo": "Analista Administrativo",
+      "dataNascimento": "1968-01-25",
+      "dataAdmissao": "2019-01-01",
+      "cpf": "10679572511",
+      "dataDemissao": "2026-04-25",
+      "salario": 6225
+    },
+    {
+      "id": "26",
+      "nome": "Pikachu",
+      "cargo": "Desenvolvedor Front-end",
+      "dataNascimento": "1969-02-26",
+      "dataAdmissao": "2020-03-02",
+      "cpf": "10706755472",
+      "salario": 6500
+    },
+    {
+      "id": "27",
+      "nome": "Homer Simpson",
+      "cargo": "Desenvolvedor Back-end",
+      "dataNascimento": "1970-03-27",
+      "dataAdmissao": "2021-05-03",
+      "cpf": "10733938361",
+      "salario": 3200
+    },
+    {
+      "id": "28",
+      "nome": "Lisa Simpson",
+      "cargo": "Designer UX/UI",
+      "dataNascimento": "1971-04-01",
+      "dataAdmissao": "2022-07-04",
+      "cpf": "10761121293",
+      "dataDemissao": "2026-07-03",
+      "salario": 3475
+    },
+    {
+      "id": "29",
+      "nome": "Bob Esponja",
+      "cargo": "Gerente de Projetos",
+      "dataNascimento": "1972-05-02",
+      "dataAdmissao": "2023-09-05",
+      "cpf": "10788304100",
+      "salario": 3750
+    },
+    {
+      "id": "30",
+      "nome": "Patrick Estrela",
+      "cargo": "Assistente Financeiro",
+      "dataNascimento": "1973-06-03",
+      "dataAdmissao": "2024-11-06",
+      "cpf": "10815487037",
+      "dataDemissao": "2026-09-05",
+      "salario": 4025
+    },
+    {
+      "id": "31",
+      "nome": "Mulan",
+      "cargo": "Analista de Recursos Humanos",
+      "dataNascimento": "1974-07-04",
+      "dataAdmissao": "2015-01-07",
+      "cpf": "10842669973",
+      "salario": 4300
+    },
+    {
+      "id": "32",
+      "nome": "Jack Sparrow",
+      "cargo": "Analista de Dados",
+      "dataNascimento": "1975-08-05",
+      "dataAdmissao": "2016-03-08",
+      "cpf": "10869852817",
+      "salario": 4575
+    },
+    {
+      "id": "33",
+      "nome": "Sherlock Holmes",
+      "cargo": "Analista de Qualidade",
+      "dataNascimento": "1976-09-06",
+      "dataAdmissao": "2017-05-09",
+      "cpf": "10897035704",
+      "salario": 4850
+    },
+    {
+      "id": "34",
+      "nome": "James Bond",
+      "cargo": "Especialista em Suporte",
+      "dataNascimento": "1977-10-07",
+      "dataAdmissao": "2018-07-10",
+      "cpf": "10924218665",
+      "salario": 5125
+    },
+    {
+      "id": "35",
+      "nome": "Maximus",
+      "cargo": "Coordenador de Marketing",
+      "dataNascimento": "1978-11-08",
+      "dataAdmissao": "2019-09-11",
+      "cpf": "10951401599",
+      "dataDemissao": "2026-02-10",
+      "salario": 5400
+    },
+    {
+      "nome": "qwer",
+      "cargo": "qwerqwerqwer",
+      "dataNascimento": "2026-11-09",
+      "dataAdmissao": "2026-11-24",
+      "dataDemissao": "",
+      "cpf": "12341234123",
+      "salario": 234234,
+      "id": "l0XCiLCp73w"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

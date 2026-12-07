@@ -1,0 +1,8 @@
+hoje vamos ver formularios controlados.
+professor vai segmentar no estilo de programação.
+
+se a gente fazr um tratamento do ende point, onde nos dados 
+que tratamos no endpoint.
+
+
+microsoft p8p para formatação em python
